@@ -1,7 +1,7 @@
 import "server-only";
 
 import { cookies } from "next/headers";
-import z4 from "zod/v4/core";
+import * as z4 from "zod/v4/core";
 
 type CookieConfig = NonNullable<
 	Parameters<Awaited<ReturnType<typeof cookies>>["set"]>[2]
