@@ -1,7 +1,7 @@
 {
 	"name": "next-hardtack-cookies",
 	"type": "module",
-	"version": "0.0.0",
+	"version": "0.0.1",
 	"description": "A library to make your Next.js cookies typesafe",
 	"author": "Alex L <iamriot.dev@gmail.com>",
 	"license": "MIT",
